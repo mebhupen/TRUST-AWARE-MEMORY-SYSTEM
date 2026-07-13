@@ -1,0 +1,462 @@
+[
+  {
+    "entity": "Startup A",
+    "fact": "Startup A raised $8m in 2021",
+    "confidence": 0.95,
+    "source": "Official Record",
+    "status": "FORGOTTEN",
+    "timestamp": "2026-06-09 10:36:18.157585",
+    "history": [
+      {
+        "old_fact": "Startup A raised $5M in 2021",
+        "new_fact": "Startup A raised $8M in 2021",
+        "timestamp": "2026-06-09 10:36:42.014644"
+      },
+      {
+        "old_fact": "Startup A raised $8M in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 11:01:23.960309"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 11:01:36.172785"
+      },
+      {
+        "old_fact": "Startup A raised $8m in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 11:01:54.580447"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 11:45:56.931708"
+      },
+      {
+        "old_fact": "Startup A raised $8m in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 11:47:52.116360"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 11:48:13.653134"
+      },
+      {
+        "old_fact": "Startup A raised $8m in 2021",
+        "new_fact": "Startup A raised $5 in 2021",
+        "timestamp": "2026-06-09 12:11:52.212627"
+      },
+      {
+        "old_fact": "Startup A raised $5 in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 12:34:25.648471"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 12:39:43.614651"
+      },
+      {
+        "old_fact": "Startup A raised $8m in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 12:40:52.712755"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 12:43:50.416837"
+      },
+      {
+        "old_fact": "Startup A raised $8m in 2021",
+        "new_fact": "Startup A raised $5m in 2021",
+        "timestamp": "2026-06-09 13:49:13.473024"
+      },
+      {
+        "old_fact": "Startup A raised $5m in 2021",
+        "new_fact": "Startup A raised $8m in 2021",
+        "timestamp": "2026-06-09 13:50:11.030668"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:45",
+        "source": "user",
+        "decision": "FORGOTTEN",
+        "reason": "Manually forgotten by user.",
+        "confidence": 0.95,
+        "value": "Startup A raised $8m in 2021",
+        "raw_claim": ""
+      }
+    ],
+    "attribute": "claim",
+    "id": ""
+  },
+  {
+    "entity": "Startup B",
+    "fact": "Startup B raised $5m in 2021",
+    "confidence": 1.0,
+    "source": "Official Record",
+    "status": "FORGOTTEN",
+    "timestamp": "2026-06-09 11:30:00.200158",
+    "history": [
+      {
+        "old_fact": "Startup B raised $5m in 2021",
+        "new_fact": "Startup B raised $8m in 2021",
+        "timestamp": "2026-06-09 11:30:17.677714"
+      },
+      {
+        "old_fact": "Startup B raised $8m in 2021",
+        "new_fact": "Startup B raised $5m in 2021",
+        "timestamp": "2026-06-09 12:01:10.337647"
+      },
+      {
+        "old_fact": "Startup B raised $5m in 2021",
+        "new_fact": "Startup B raised $8 in 2021",
+        "timestamp": "2026-06-09 12:01:42.013328"
+      },
+      {
+        "old_fact": "Startup B raised $8 in 2021",
+        "new_fact": "Startup B raised $5 in 2021",
+        "timestamp": "2026-06-09 12:08:21.095601"
+      },
+      {
+        "old_fact": "Startup B raised $5 in 2021",
+        "new_fact": "Startup B raised $5m in 2021",
+        "timestamp": "2026-06-09 13:20:12.410305"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:52",
+        "source": "user",
+        "decision": "FORGOTTEN",
+        "reason": "Manually forgotten by user.",
+        "confidence": 1.0,
+        "value": "Startup B raised $5m in 2021",
+        "raw_claim": ""
+      }
+    ],
+    "attribute": "claim",
+    "id": ""
+  },
+  {
+    "entity": "",
+    "fact": "",
+    "confidence": 1.0,
+    "source": "Official Record",
+    "status": "FORGOTTEN",
+    "timestamp": "2026-06-09 12:33:44.377676",
+    "history": [],
+    "attribute": "claim",
+    "id": ""
+  },
+  {
+    "id": "FEA82CC6",
+    "entity": "Startup",
+    "attribute": "funding",
+    "fact": "$5M in 2021",
+    "confidence": 0.38,
+    "source": "Official Record",
+    "status": "FORGOTTEN",
+    "timestamp": "2026-06-09 14:14:20",
+    "history": [
+      {
+        "timestamp": "2026-06-09 14:14:20",
+        "source": "Official Record",
+        "raw_claim": "Startup A raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.95,
+        "decision": "ACCEPTED",
+        "reason": "New fact accepted from Official Record at 95% confidence."
+      },
+      {
+        "timestamp": "2026-06-09 14:14:47",
+        "source": "News",
+        "raw_claim": "Startup A raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.65,
+        "decision": "DOWNGRADED",
+        "reason": "Lower credibility than existing. Stored as alternative at 65%."
+      },
+      {
+        "timestamp": "2026-06-09 14:15:05",
+        "source": "News",
+        "raw_claim": "Startup A raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.65,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-confidence conflict. Both entries downgraded. New conf=65%. Awaiting further corroboration."
+      },
+      {
+        "timestamp": "2026-06-09 14:15:05",
+        "source": "system",
+        "raw_claim": "Startup A raised $8m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.65,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-conflict penalty applied (incoming claim from News)."
+      },
+      {
+        "timestamp": "2026-06-09 14:16:39",
+        "source": "Anonymous",
+        "raw_claim": "Startup A raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.2,
+        "decision": "DOWNGRADED",
+        "reason": "Lower credibility than existing. Stored as alternative at 20%."
+      },
+      {
+        "timestamp": "2026-06-09 14:18:17",
+        "source": "Official Record",
+        "raw_claim": "Startup B raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 1.0,
+        "decision": "REINFORCED",
+        "reason": "Corroborated by Official Record. Confidence boosted to 100%."
+      },
+      {
+        "timestamp": "2026-06-09 14:18:51",
+        "source": "News",
+        "raw_claim": "Startup B raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.78,
+        "decision": "REINFORCED",
+        "reason": "Corroborated by News. Confidence boosted to 78%."
+      },
+      {
+        "timestamp": "2026-06-09 14:19:57",
+        "source": "Anonymous",
+        "raw_claim": "Startup B raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.1,
+        "decision": "DOWNGRADED",
+        "reason": "Lower credibility than existing. Stored as alternative at 10%."
+      },
+      {
+        "timestamp": "2026-06-09 14:20:24",
+        "source": "Blog",
+        "raw_claim": "Startup B raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.45,
+        "decision": "DOWNGRADED",
+        "reason": "Lower credibility than existing. Stored as alternative at 45%."
+      },
+      {
+        "timestamp": "2026-06-09 14:21:10",
+        "source": "Blog",
+        "raw_claim": "Startup A raised $5m in 2022",
+        "value": "$5M in 2022",
+        "confidence": 0.45,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-confidence conflict. Both entries downgraded. New conf=45%. Awaiting further corroboration."
+      },
+      {
+        "timestamp": "2026-06-09 14:21:10",
+        "source": "system",
+        "raw_claim": "Startup A raised $5m in 2022",
+        "value": "$5M in 2021",
+        "confidence": 0.38,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-conflict penalty applied (incoming claim from Blog)."
+      },
+      {
+        "timestamp": "2026-06-09 14:23:00",
+        "source": "user",
+        "decision": "FORGOTTEN",
+        "reason": "Manually forgotten by user.",
+        "confidence": 0.38,
+        "value": "$5M in 2021",
+        "raw_claim": ""
+      }
+    ]
+  },
+  {
+    "id": "1E392C7B",
+    "entity": "Startup",
+    "attribute": "funding",
+    "fact": "$5M in 2021",
+    "confidence": 0.68,
+    "source": "Bloomberg",
+    "status": "DOWNGRADED",
+    "timestamp": "2026-06-09 14:23:21",
+    "history": [
+      {
+        "timestamp": "2026-06-09 14:23:21",
+        "source": "News",
+        "raw_claim": "Startup A raised $5M in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.75,
+        "decision": "ACCEPTED",
+        "reason": "New fact accepted from News at 75% confidence."
+      },
+      {
+        "timestamp": "2026-06-09 14:23:46",
+        "source": "Bloomberg",
+        "raw_claim": "Startup A raised $8M in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.88,
+        "decision": "REVISED",
+        "reason": "Higher-credibility source (Bloomberg, 88%) supersedes '$5M in 2021' from News. Memory revised."
+      },
+      {
+        "timestamp": "2026-06-09 14:24:11",
+        "source": "Official Record",
+        "raw_claim": "Startup A raised $8M in 2022",
+        "value": "$8M in 2022",
+        "confidence": 0.85,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-confidence conflict. Both entries downgraded. New conf=85%. Awaiting further corroboration."
+      },
+      {
+        "timestamp": "2026-06-09 14:24:11",
+        "source": "system",
+        "raw_claim": "Startup A raised $8M in 2022",
+        "value": "$8M in 2021",
+        "confidence": 0.68,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-conflict penalty applied (incoming claim from Official Record)."
+      },
+      {
+        "timestamp": "2026-06-09 14:28:27",
+        "source": "News",
+        "raw_claim": "Startup A raised $10M in 2022",
+        "value": "$10M in 2022",
+        "confidence": 0.65,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-confidence conflict. Both entries downgraded. New conf=65%. Awaiting further corroboration."
+      },
+      {
+        "timestamp": "2026-06-09 14:28:27",
+        "source": "system",
+        "raw_claim": "Startup A raised $10M in 2022",
+        "value": "$8M in 2021",
+        "confidence": 0.48,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-conflict penalty applied (incoming claim from News)."
+      },
+      {
+        "timestamp": "2026-06-09 14:43:47",
+        "source": "Bloomberg",
+        "raw_claim": "Startup C raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.88,
+        "decision": "REVISED",
+        "reason": "Higher-credibility source (Bloomberg, 88%) supersedes '$8M in 2021' from Bloomberg. Memory revised."
+      },
+      {
+        "timestamp": "2026-06-09 14:43:49",
+        "source": "Bloomberg",
+        "raw_claim": "Startup C raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.96,
+        "decision": "MERGED",
+        "reason": "Same fact confirmed by multiple sources. Evidence merged from Bloomberg. Confidence increased to 96%."
+      },
+      {
+        "timestamp": "2026-06-09 14:44:03",
+        "source": "News",
+        "raw_claim": "Startup C raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.83,
+        "decision": "MERGED",
+        "reason": "Same fact confirmed by multiple sources. Evidence merged from News. Confidence increased to 83%."
+      },
+      {
+        "timestamp": "2026-06-09 14:44:46",
+        "source": "Official Record",
+        "raw_claim": "Startup C raised $5m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 1.0,
+        "decision": "MERGED",
+        "reason": "Same fact confirmed by multiple sources. Evidence merged from Official Record. Confidence increased to 100%."
+      },
+      {
+        "timestamp": "2026-06-09 14:44:58",
+        "source": "Official Record",
+        "raw_claim": "Startup C raised $8m in 2021",
+        "value": "$8M in 2021",
+        "confidence": 0.85,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-confidence conflict. Both entries downgraded. New conf=85%. Awaiting further corroboration."
+      },
+      {
+        "timestamp": "2026-06-09 14:44:58",
+        "source": "system",
+        "raw_claim": "Startup C raised $8m in 2021",
+        "value": "$5M in 2021",
+        "confidence": 0.68,
+        "decision": "DOWNGRADED",
+        "reason": "Equal-conflict penalty applied (incoming claim from Official Record)."
+      }
+    ]
+  },
+  {
+    "id": "A8B46C09",
+    "entity": "Alice Chen",
+    "attribute": "CEO",
+    "fact": "Alice Chen",
+    "confidence": 0.83,
+    "source": "Bloomberg",
+    "status": "REINFORCED",
+    "timestamp": "2026-06-09 14:26:13",
+    "history": [
+      {
+        "timestamp": "2026-06-09 14:26:13",
+        "source": "Bloomberg",
+        "raw_claim": "Alice Chen is CEO of Startup A",
+        "value": "Alice Chen",
+        "confidence": 0.88,
+        "decision": "ACCEPTED",
+        "reason": "New fact accepted from Bloomberg at 88% confidence."
+      },
+      {
+        "timestamp": "2026-06-09 14:27:01",
+        "source": "News",
+        "raw_claim": "Alice Chen leads Startup A as chief executive",
+        "value": "Alice Chen",
+        "confidence": 0.83,
+        "decision": "REINFORCED",
+        "reason": "Corroborated by News. Confidence boosted to 83%."
+      }
+    ]
+  },
+  {
+    "id": "86A3875D",
+    "entity": "Bob Smith",
+    "attribute": "CEO",
+    "fact": "Bob Smith",
+    "confidence": 0.45,
+    "source": "Twitter / X",
+    "status": "ACCEPTED",
+    "timestamp": "2026-06-09 14:27:39",
+    "history": [
+      {
+        "timestamp": "2026-06-09 14:27:39",
+        "source": "Twitter / X",
+        "raw_claim": "Bob Smith is the CEO of Startup A",
+        "value": "Bob Smith",
+        "confidence": 0.45,
+        "decision": "ACCEPTED",
+        "reason": "New fact accepted from Twitter / X at 45% confidence."
+      }
+    ]
+  },
+  {
+    "id": "D6F0CCFC",
+    "entity": "Startup",
+    "attribute": "IPO",
+    "fact": "planned 2024",
+    "confidence": 0.3,
+    "source": "Anonymous",
+    "status": "ACCEPTED",
+    "timestamp": "2026-06-09 14:28:41",
+    "history": [
+      {
+        "timestamp": "2026-06-09 14:28:41",
+        "source": "Anonymous",
+        "raw_claim": "Startup A IPO planned for 2024",
+        "value": "planned 2024",
+        "confidence": 0.3,
+        "decision": "ACCEPTED",
+        "reason": "New fact accepted from Anonymous at 30% confidence."
+      }
+    ]
+  }
+]
